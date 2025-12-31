@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variant 3 - Classic Grid</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="v3-body">
+    <!-- Top Bar -->
+    <div class="v3-top-bar">
+        <div class="v3-container v3-top-bar-inner">
+            <span>Welcome to the Yellow Pages Community</span>
+            <div class="v3-auth-links">
+                <a href="#">Register Business</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Header -->
+    <header class="v3-header v3-container">
+        <div class="v3-logo">BizDirectory</div>
+        <div class="v3-search-bar">
+            <input type="text" placeholder="Keyword...">
+            <input type="text" placeholder="Location...">
+            <button><i data-lucide="search" width="18"></i></button>
+        </div>
+    </header>
+
+    <!-- Main Grid -->
+    <main class="v3-container v3-main">
+        <div class="v3-sidebar">
+            <h3>Categories</h3>
+            <ul>
+                <li>Automotive</li>
+                <li>Beauty & Spa</li>
+                <li>Home Services</li>
+                <li>Restaurants</li>
+                <li>Shopping</li>
+            </ul>
+        </div>
+
+        <div class="v3-content">
+            <h2 class="v3-section-head">Featured Listings</h2>
+            <div class="v3-grid">
+                <!-- Card 1 -->
+                <div class="v3-card">
+                    <div class="v3-card-header">
+                        <h4>Joe's Auto Repair</h4>
+                        <span class="v3-badge">Automotive</span>
+                    </div>
+                    <div class="v3-card-body">
+                        <p>Reliable auto repair services for all makes and models.</p>
+                        <div class="v3-info-row">
+                            <strong>Open:</strong> 08:00 - 18:00
+                        </div>
+                        <div class="v3-info-row">
+                            <strong>Loc:</strong> Industrial Park
+                        </div>
+                    </div>
+                    <div class="v3-card-footer">
+                        <a href="#">View Details</a>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="v3-card">
+                    <div class="v3-card-header">
+                        <h4>Bella Spa</h4>
+                        <span class="v3-badge">Beauty & Spa</span>
+                    </div>
+                    <div class="v3-card-body">
+                        <p>Relax and rejuvenate with our premium spa treatments.</p>
+                        <div class="v3-info-row">
+                            <strong>Open:</strong> 10:00 - 20:00
+                        </div>
+                        <div class="v3-info-row">
+                            <strong>Loc:</strong> High Street
+                        </div>
+                    </div>
+                    <div class="v3-card-footer">
+                        <a href="#">View Details</a>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="v3-card">
+                    <div class="v3-card-header">
+                        <h4>Green Garden</h4>
+                        <span class="v3-badge">Home Services</span>
+                    </div>
+                    <div class="v3-card-body">
+                        <p>Expert landscaping and gardening services.</p>
+                        <div class="v3-info-row">
+                            <strong>Open:</strong> 07:00 - 17:00
+                        </div>
+                        <div class="v3-info-row">
+                            <strong>Loc:</strong> Suburbs
+                        </div>
+                    </div>
+                    <div class="v3-card-footer">
+                        <a href="#">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

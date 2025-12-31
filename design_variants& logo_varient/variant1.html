@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variant 1 - Modern & Clean</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="v1-body">
+    <!-- Hero Section -->
+    <section class="v1-hero">
+        <div class="v1-container">
+            <h1 class="v1-title">Find Your Local <span class="v1-highlight">Community</span></h1>
+            <p class="v1-subtitle">Connect with trusted small businesses in your area. From salons to shoe stores, we have it all.</p>
+            <div class="v1-search-box">
+                <input type="text" placeholder="What are you looking for?" class="v1-search-input">
+                <button class="v1-search-btn">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="v1-section v1-container">
+        <h2 class="v1-section-title">Popular Categories</h2>
+        <div class="v1-categories">
+            <div class="v1-category-card">Saloon</div>
+            <div class="v1-category-card">Shoes</div>
+            <div class="v1-category-card">Restaurant</div>
+            <div class="v1-category-card">Services</div>
+        </div>
+    </section>
+
+    <!-- Business List -->
+    <section class="v1-section v1-container" style="background-color: #f8fafc;">
+        <h2 class="v1-section-title">Featured Businesses</h2>
+        <div class="v1-grid">
+            <!-- Card 1 -->
+            <div class="v1-card">
+                <div class="v1-card-image"></div>
+                <div class="v1-card-body">
+                    <span class="v1-card-category">Saloon</span>
+                    <h3 class="v1-card-title">Style Cuts</h3>
+                    <p class="v1-card-desc">Premium hair styling and grooming services for men and women.</p>
+                    <div class="v1-card-meta">
+                        <div class="v1-meta-item"><i data-lucide="map-pin" width="14"></i> Downtown</div>
+                        <div class="v1-meta-item"><i data-lucide="clock" width="14"></i> 09:00 - 20:00</div>
+                    </div>
+                    <a href="#" class="v1-card-link">View Profile <i data-lucide="arrow-right" width="16"></i></a>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="v1-card">
+                <div class="v1-card-image"></div>
+                <div class="v1-card-body">
+                    <span class="v1-card-category">Shoes</span>
+                    <h3 class="v1-card-title">Comfort Steps</h3>
+                    <p class="v1-card-desc">Wide range of comfortable and stylish footwear for all ages.</p>
+                    <div class="v1-card-meta">
+                        <div class="v1-meta-item"><i data-lucide="map-pin" width="14"></i> West Mall</div>
+                        <div class="v1-meta-item"><i data-lucide="clock" width="14"></i> 10:00 - 21:00</div>
+                    </div>
+                    <a href="#" class="v1-card-link">View Profile <i data-lucide="arrow-right" width="16"></i></a>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="v1-card">
+                <div class="v1-card-image"></div>
+                <div class="v1-card-body">
+                    <span class="v1-card-category">Restaurant</span>
+                    <h3 class="v1-card-title">The Local Bite</h3>
+                    <p class="v1-card-desc">Authentic local cuisine made with fresh ingredients.</p>
+                    <div class="v1-card-meta">
+                        <div class="v1-meta-item"><i data-lucide="map-pin" width="14"></i> Main St</div>
+                        <div class="v1-meta-item"><i data-lucide="clock" width="14"></i> 11:00 - 23:00</div>
+                    </div>
+                    <a href="#" class="v1-card-link">View Profile <i data-lucide="arrow-right" width="16"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
